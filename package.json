@@ -1,0 +1,20 @@
+{
+  "name": "obsidian-mspaint-plugin",
+  "version": "1.0.0",
+  "description": "Open images in MS Paint (or any image editor) from context menu.",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc -noEmit && node esbuild.config.mjs production"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^16.11.21",
+    "esbuild": "0.14.25",
+    "obsidian": "latest",
+    "tslib": "^2.6.2",
+    "typescript": "^5.2.2"
+  }
+}

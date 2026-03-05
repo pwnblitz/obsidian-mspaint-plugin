@@ -1,0 +1,10 @@
+{
+  "id": "obsidian-mspaint-plugin",
+  "name": "Open in MS Paint",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "Right-click an image to open it in MS Paint (or your preferred editor).",
+  "author": "Your Name",
+  "authorUrl": "",
+  "isDesktopOnly": true
+}
